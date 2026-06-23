@@ -1,2 +1,2 @@
 print('ветка master')
-print('hello')
+print('ветка конфликт')
